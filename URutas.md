@@ -1,5 +1,7 @@
 # URutas project
 
+[Home](./Home)
+
 This is a website that uses NLP to create a learning path!
 
 ## Context
