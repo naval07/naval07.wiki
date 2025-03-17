@@ -1,6 +1,6 @@
 # Welcome to my Wiki!
 
-This is my first approach to a wiki. This is going to be my index page.
+This is my first wiki. This is going to be an index page.
 
 ## Index
 
